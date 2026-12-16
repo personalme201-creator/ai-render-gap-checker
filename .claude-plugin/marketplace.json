@@ -1,0 +1,15 @@
+{
+  "name": "thanveerulhak",
+  "description": "SEO, GEO and SEO automation plugins by Thanveerul Hak",
+  "owner": {
+    "name": "Thanveerul Hak",
+    "url": "https://thanveerulhak.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-render-gap-checker",
+      "source": "./",
+      "description": "See what ChatGPT, Claude, Perplexity and Common Crawl crawlers receive without JavaScript, compared with what a browser renders."
+    }
+  ]
+}
