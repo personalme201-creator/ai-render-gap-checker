@@ -1,7 +1,7 @@
 {
   "name": "ai-render-gap-checker",
   "displayName": "AI Render Gap Checker",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Shows what AI crawlers (ChatGPT, Claude, Perplexity, Common Crawl) receive from a page without JavaScript, compared with what a real browser renders. Reports missing copy, missing headings and SEO tags that only exist after JavaScript runs.",
   "author": {
     "name": "Thanveerul Hak",
